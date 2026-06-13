@@ -60,7 +60,7 @@
         "know", "expert", "good at", "languages", "tools", "framework",
       ],
       reply:
-        "Irfan's tech stack:\n\n🎨 Frontend: Angular 16–22, TypeScript, RxJS, Signals, Lit, Web Components, PrimeNG, Angular CDK, Monaco Editor, Nx Monorepo, HTML/CSS/SCSS\n⚙️ Backend: NestJS, Node.js, Express, REST APIs, Knex, JWT, OAuth/OIDC\n🗄️ Database: PostgreSQL, MongoDB, MySQL, Redis, Meilisearch\n☁️ DevOps: Docker, Kubernetes, AWS, CI/CD, Git, RabbitMQ, OpenTelemetry, SigNoz, Jest, Webpack\n🧠 Concepts: SDK Development, Microservices, Event-Driven & Multi-tenant Architecture, BPMN/Workflow Engines, System Design\n🗣️ Languages: English, Malayalam, Tamil",
+        "Irfan's tech stack:\n\n🎨 Frontend: Angular 16–22, TypeScript, RxJS, Signals, Lit, Web Components, PrimeNG, Angular CDK, Monaco Editor, Nx Monorepo, HTML/CSS/SCSS\n⚙️ Backend: NestJS, Node.js, Express, REST APIs, Knex, JWT, OAuth/OIDC, Testcontainers\n🗄️ Database: PostgreSQL, MongoDB, MySQL, Redis, Meilisearch\n☁️ DevOps: Docker, Kubernetes, Helm, AWS, CI/CD, Git, RabbitMQ, OpenTelemetry, SigNoz, Jest, Webpack\n🧠 Concepts: SDK Development, Microservices, Event-Driven & Multi-tenant Architecture, BPMN/Workflow Engines, System Design\n🗣️ Languages: English, Malayalam, Tamil",
     },
     {
       id: "frontend",
@@ -70,7 +70,7 @@
     },
     {
       id: "backend",
-      keywords: ["backend", "back-end", "node", "nestjs", "express", "api", "server", "jwt", "oauth", "oidc", "knex"],
+      keywords: ["backend", "back-end", "node", "nestjs", "express", "api", "server", "jwt", "oauth", "oidc", "knex", "testcontainers"],
       reply:
         "On the backend Irfan works with NestJS, Node.js and Express, building REST APIs secured with JWT and OAuth. He's also built Config Ledger — a Git-like version control system for configuration.",
     },
@@ -82,7 +82,7 @@
     },
     {
       id: "devops",
-      keywords: ["devops", "docker", "kubernetes", "k8s", "aws", "ci/cd", "cicd", "deploy", "rabbitmq", "cloud", "opentelemetry", "telemetry", "observability", "signoz", "jest", "testing", "webpack"],
+      keywords: ["devops", "docker", "kubernetes", "k8s", "aws", "ci/cd", "cicd", "deploy", "rabbitmq", "cloud", "opentelemetry", "telemetry", "observability", "signoz", "jest", "testing", "webpack", "helm"],
       reply:
         "For DevOps Irfan uses Docker, Kubernetes and AWS, with CI/CD pipelines, Git for version control and RabbitMQ for async messaging.",
     },
