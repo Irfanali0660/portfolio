@@ -7,11 +7,11 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
 	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet" />
-	<meta name="description" content="Irfan Ali | A Full stack developer in MEAN stack | Located in kerala, india">
-	<meta name="keywords" content="HTML, CSS, JavaScript, Angular , node.js, express.js, mongodb, full stack developer, Mean stack ,india, kerala, developer, freelancer">
+	<meta name="description" content="Irfan Ali | Software Engineer with 3+ years building enterprise web apps with Angular & Node.js. Helped build a low-code/no-code platform at Neutrinos. Based in Kerala, India.">
+	<meta name="keywords" content="Irfan Ali, Software Engineer, Angular, TypeScript, RxJS, Signals, NestJS, Node.js, Express, PostgreSQL, MongoDB, MySQL, Docker, Kubernetes, AWS, low-code, no-code, full stack developer, Kerala, India">
 	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
 	<link rel="stylesheet" href="css/animate.css" />
-	<link rel="shortcut icon" href="images/crop.jpeg" type="image/x-icon">
+	<link rel="shortcut icon" href="images/Irfanali-office.png" type="image/x-icon">
 	<link rel="stylesheet" href="css/owl.carousel.min.css" />
 	<link rel="stylesheet" href="css/owl.theme.default.min.css" />
 	<link rel="stylesheet" href="css/magnific-popup.css" />
@@ -25,6 +25,16 @@
 	<link rel="stylesheet" href="css/flaticon.css" />
 	<link rel="stylesheet" href="css/icomoon.css" />
 	<link rel="stylesheet" href="css/style.css" />
+	<link rel="stylesheet" href="css/dark-theme.css?v=3" />
+	<link rel="stylesheet" href="css/animations.css?v=4" />
+	<link rel="stylesheet" href="css/cursor.css?v=2" />
+	<link rel="stylesheet" href="css/light-theme.css?v=2" />
+	<script>
+		/* apply saved theme early to avoid a flash of the wrong theme (default: dark) */
+		(function () {
+			try { if ((localStorage.getItem('theme') || 'dark') === 'light') document.documentElement.classList.add('light'); } catch (e) {}
+		})();
+	</script>
 </head>
 
 <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
@@ -59,10 +69,28 @@
 					<li class="nav-item">
 						<a href="#contact-section" class="nav-link"><span>Contact</span></a>
 					</li>
+					<li class="nav-item">
+						<a href="#" class="nav-link" id="theme-toggle" title="Toggle dark / light theme" aria-label="Toggle theme"><span id="theme-ico">🌙</span></a>
+					</li>
 				</ul>
 			</div>
 		</div>
 	</nav>
+	<style>
+		/* ===== Hero: transparent so the single site-wide animated bg flows through ===== */
+		#home-section.hero { position: relative; overflow: hidden; background: transparent !important; }
+		#home-section .owl-carousel.home-slider,
+		#home-section .owl-carousel.home-slider .slider-item { background: transparent !important; }
+		#home-section .owl-carousel.home-slider { z-index: 1; }   /* content above the global bg layers */
+
+		/* readable text on the dark hero */
+		#home-section .slider-text h2 { color: #e9e9ee !important; }
+		#home-section .slider-text p  { color: rgba(255,255,255,.82) !important; }
+		/* glow ring on the avatar */
+		#home-section .circular-image {
+			box-shadow: 0 0 0 6px rgba(245,166,35,.15), 0 18px 60px rgba(0,0,0,.55);
+		}
+	</style>
 	<section id="home-section" class="hero">
 		<div class="home-slider owl-carousel">
 			<div class="slider-item">
@@ -79,7 +107,7 @@
                   align-items: center;
                 ">
 							<div class="circular-image" style="
-                    background-image: url(images/IRFAN\ ALI.E\ BCK57.jpg);
+                    background-image: url(images/irfanali-passport.JPG);
                     background-size: cover;
                     border-radius: 50%;
                     width: 450px;
@@ -93,7 +121,7 @@
 							<div class="text">
 								<span class="subheading">Hello!</span>
 								<h1 class="mb-4 mt-3">I'm <span>Irfan Ali</span></h1>
-								<h2 class="mb-4">A Fullstack developer</h2>
+								<h2 class="mb-4"><span id="typed-role">A Software Engineer</span></h2>
 								<p>
 									<a href="#about-section" class="btn btn-primary py-3 px-4">about me</a>
 									<a href="#projects-section" class="btn btn-white btn-outline-white py-3 px-4">My works</a>
@@ -110,7 +138,7 @@
 					<div class="row d-flex no-gutters slider-text align-items-end justify-content-end"
 						data-scrollax-parent="true">
 						<div class="one-third js-fullheight order-md-last img" style="display: flex; justify-content: center; align-items:center;">
-							<div class="circular-image" style="background-image: url(images/crop.jpeg); background-size: cover; border-radius: 50%; width: 450px; height: 450px;"></div>
+							<div class="circular-image" style="background-image: url(images/Irfanali-office.png); background-size: cover; border-radius: 50%; width: 450px; height: 450px;"></div>
 							<div class="overlay"></div>
 						  </div>
 						  
@@ -140,7 +168,7 @@
 					<div class="img-about img d-flex align-items-stretch">
 						<div class="overlay"></div>
 						<div class="img d-flex align-self-stretch align-items-center"
-							style="background-image: url(images/Irfanali.jpg)"></div>
+							style="background-image: url(images/irfanali-microsoft.png)"></div>
 					</div>
 				</div>
 				<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
@@ -149,7 +177,7 @@
 							<h1 class="big">About</h1>
 							<h2 class="mb-4">About Me</h2>
 							<p>
-								An enthusiastic engineering who is a self-lerner and capable to use technical skills for the betterment of the organization. A diploma computer Engineering has enhanced my proficiency in developing web sites and looking forward to work in a competitive environment that enhances overall learning.
+								Software Engineer with 3+ years of experience building web applications with the Angular and Node.js ecosystems. Currently a Software Engineer (SDE 2) at Neutrinos, where he helped build an enterprise low-code/no-code platform from the ground up &mdash; with workflow automation, case management and a multi-tenant architecture. Passionate about clean, scalable frontends and well-designed APIs.
 							</p>
 							<ul class="about-info mt-4 px-md-0 px-2">
 								<li class="d-flex">
@@ -177,8 +205,8 @@
 					<div class="counter-wrap ftco-animate d-flex mt-md-3">
 						<div class="text">
 							<p class="mb-4">
-								<span class="number" data-number="6">6</span>
-								<span>Project completed</span>
+								<span class="number" data-number="10">10</span>
+								<span>Projects completed</span>
 							</p>
 							<div class="d-flex justify-content-center">
 								<ul class="ftco-footer-social list-unstyled float-md-left float-lft">
@@ -189,13 +217,13 @@
 										<a href="https://github.com/irfanali0660" target="_blank"><span class="icon-github"></span></a>
 									</li>
 									<li class="ftco-animate">
-										<a href="https://leetcode.com/irfanali777/" target="_blank"><svg style="width: 30px; height: 30px; margin-left: 10px !important; margin-top: 8px !important;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="leetcode"><path fill="#B3B1B0" d="M22 14.355c0-.742-.564-1.346-1.26-1.346H10.676c-.696 0-1.26.604-1.26 1.346s.563 1.346 1.26 1.346H20.74c.696.001 1.26-.603 1.26-1.346z"></path><path fill="#E7A41F" d="m3.482 18.187 4.313 4.361c.973.979 2.318 1.452 3.803 1.452 1.485 0 2.83-.512 3.805-1.494l2.588-2.637c.51-.514.492-1.365-.039-1.9-.531-.535-1.375-.553-1.884-.039l-2.676 2.607c-.462.467-1.102.662-1.809.662s-1.346-.195-1.81-.662l-4.298-4.363c-.463-.467-.696-1.15-.696-1.863 0-.713.233-1.357.696-1.824l4.285-4.38c.463-.467 1.116-.645 1.822-.645s1.346.195 1.809.662l2.676 2.606c.51.515 1.354.497 1.885-.038.531-.536.549-1.387.039-1.901l-2.588-2.636a4.994 4.994 0 0 0-2.392-1.33l-.034-.007 2.447-2.503c.512-.514.494-1.366-.037-1.901-.531-.535-1.376-.552-1.887-.038l-10.018 10.1C2.509 11.458 2 12.813 2 14.311c0 1.498.509 2.896 1.482 3.876z"></path><path fill="#070706" d="M8.115 22.814a2.109 2.109 0 0 1-.474-.361c-1.327-1.333-2.66-2.66-3.984-3.997-1.989-2.008-2.302-4.937-.786-7.32a6 6 0 0 1 .839-1.004L13.333.489c.625-.626 1.498-.652 2.079-.067.56.563.527 1.455-.078 2.066-.769.776-1.539 1.55-2.309 2.325-.041.122-.14.2-.225.287-.863.876-1.75 1.729-2.601 2.618-.111.116-.262.186-.372.305-1.423 1.423-2.863 2.83-4.266 4.272-1.135 1.167-1.097 2.938.068 4.127 1.308 1.336 2.639 2.65 3.961 3.974.067.067.136.132.204.198.468.303.474 1.25.183 1.671-.321.465-.74.75-1.333.728-.199-.006-.363-.086-.529-.179z"></path></svg></a>
+										<a href="https://leetcode.com/irfanali777/" target="_blank"><svg style="width: 26px; height: 26px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="leetcode"><path fill="#B3B1B0" d="M22 14.355c0-.742-.564-1.346-1.26-1.346H10.676c-.696 0-1.26.604-1.26 1.346s.563 1.346 1.26 1.346H20.74c.696.001 1.26-.603 1.26-1.346z"></path><path fill="#E7A41F" d="m3.482 18.187 4.313 4.361c.973.979 2.318 1.452 3.803 1.452 1.485 0 2.83-.512 3.805-1.494l2.588-2.637c.51-.514.492-1.365-.039-1.9-.531-.535-1.375-.553-1.884-.039l-2.676 2.607c-.462.467-1.102.662-1.809.662s-1.346-.195-1.81-.662l-4.298-4.363c-.463-.467-.696-1.15-.696-1.863 0-.713.233-1.357.696-1.824l4.285-4.38c.463-.467 1.116-.645 1.822-.645s1.346.195 1.809.662l2.676 2.606c.51.515 1.354.497 1.885-.038.531-.536.549-1.387.039-1.901l-2.588-2.636a4.994 4.994 0 0 0-2.392-1.33l-.034-.007 2.447-2.503c.512-.514.494-1.366-.037-1.901-.531-.535-1.376-.552-1.887-.038l-10.018 10.1C2.509 11.458 2 12.813 2 14.311c0 1.498.509 2.896 1.482 3.876z"></path><path fill="#070706" d="M8.115 22.814a2.109 2.109 0 0 1-.474-.361c-1.327-1.333-2.66-2.66-3.984-3.997-1.989-2.008-2.302-4.937-.786-7.32a6 6 0 0 1 .839-1.004L13.333.489c.625-.626 1.498-.652 2.079-.067.56.563.527 1.455-.078 2.066-.769.776-1.539 1.55-2.309 2.325-.041.122-.14.2-.225.287-.863.876-1.75 1.729-2.601 2.618-.111.116-.262.186-.372.305-1.423 1.423-2.863 2.83-4.266 4.272-1.135 1.167-1.097 2.938.068 4.127 1.308 1.336 2.639 2.65 3.961 3.974.067.067.136.132.204.198.468.303.474 1.25.183 1.671-.321.465-.74.75-1.333.728-.199-.006-.363-.086-.529-.179z"></path></svg></a>
 									</li>
 								</ul>
 							</div>
 							<p>
-								<a href="https://github.com/Irfanali0660/new_portfolio/raw/main/Irfan_ali.pdf" class="btn btn-primary py-3 px-3" download="Irfan_ali.pdf">Download Resume</a>
-							</p>							
+								<a href="#" class="btn btn-primary py-3 px-3" id="open-resume">Preview Resume</a>
+							</p>
 						</div>
 					</div>
 				</div>
@@ -207,46 +235,55 @@
 		<div class="container">
 			<div class="row justify-content-center pb-5">
 				<div class="col-md-10 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Education</h1>
-					<h2 class="mb-4">Education</h2>
+					<h1 class="big big-2">Resume</h1>
+					<h2 class="mb-4">Experience &amp; Education</h2>
 					<p>
-						Resourceful and dedicated college student with exceller analytical skills and a demonstrated commitment to providing great customer service .Strong organization abilities with proven Successes managing multiple academic projects and volunteering events. Well-rounded and professional team player dedicated to continuing academic pursuits at a course level.
+						3+ years of professional experience delivering enterprise and full-stack web applications, backed by a strong foundation in computer engineering.
 					</p>
 				</div>
 			</div>
 			<div class="row">
 				<div class="col-md-6">
+					<h3 class="mb-4" style="color:#F5A623;font-weight:600;">Experience</h3>
 					<div class="resume-wrap ftco-animate">
-						<span class="date">2022-2023</span>
-						<h2>MEAN STACK Developer</h2>
-						<span class="position">BROTOTYPE</span>
+						<span class="date">Nov 2023 - Present</span>
+						<h2>Software Engineer (SDE 2)</h2>
+						<span class="position">Neutrinos</span>
 						<p class="mt-4">
-							Brocamp is a self-learning platform.we emphasize self-directed learning. I have completed two industrial-level projects, and during that time, we worked continuously for 9-12 hours a day over an 8-month period.
+							Helped build <strong>Alpha</strong> &mdash; a low-code/no-code platform &mdash; and <strong>Workflow Studio</strong> from the ground up, using Angular 17 (standalone components &amp; signals). Built the multi-tenant architecture, <strong>Config Ledger</strong> (a Git-like version control system for configuration) and a reusable <strong>Lit component library (50+ components)</strong>. Optimized key database queries from ~2s to under 500ms.
 						</p>
 					</div>
 					<div class="resume-wrap ftco-animate">
-						<span class="date">2019-2022</span>
-						<h2>Diploma in Computer engineering</h2>
-						<span class="position">Ma'din Polytechnic College,Malappuram</span>
+						<span class="date">2022 - Jan 2024</span>
+						<h2>MEAN Stack Developer</h2>
+						<span class="position">Software Developer</span>
 						<p class="mt-4">
-							I just completed in diploma computer engineering with 8.95 CGPA.Also I was computer assosiation Secretary in collage.I did two projects in collage
+							Built full-stack apps with Angular, Node.js and MongoDB. Delivered e-commerce and developer-forum platforms, implemented authentication with JWT and OAuth, and deployed with AWS and CI/CD pipelines.
 						</p>
 					</div>
 				</div>
 
 				<div class="col-md-6">
+					<h3 class="mb-4" style="color:#F5A623;font-weight:600;">Education</h3>
 					<div class="resume-wrap ftco-animate">
-						<span class="date">2017 - 2019</span>
-						<h2>Plus Two Science</h2>
-						<span class="position">G.V.H.S.S Kondotty,Malappuram</span>
+						<span class="date">2016 - 2022</span>
+						<h2>Diploma in Computer Engineering</h2>
+						<span class="position">Madin Polytechnic, Malappuram &middot; CGPA 8.65</span>
 						<p class="mt-4">
-							I completed my plus two education from gvhss Kondotty with 78% in Board exam.I was a Bio-science student
+							Completed a Diploma in Computer Engineering with a CGPA of 8.65. Served as Computer Association Secretary and built two academic projects.
 						</p>
 					</div>
-		
+					<div class="resume-wrap ftco-animate">
+						<span class="date">2017 - 2019</span>
+						<h2>Higher Secondary</h2>
+						<span class="position">GVHSS Kondotty, Malappuram</span>
+						<p class="mt-4">
+							Completed Higher Secondary education at GVHSS Kondotty. Coursework &amp; self-study covers Data Structures, Docker, Kubernetes, Microservices Architecture and System Design basics.
+						</p>
+					</div>
 				</div>
 			</div>
-		
+
 		</div>
 	</section>
 
@@ -255,9 +292,9 @@
 			<div class="row justify-content-center py-5 mt-5">
 				<div class="col-md-12 heading-section text-center ftco-animate">
 					<h1 class="big big-2">Services</h1>
-					<h2 class="mb-4">Services</h2>
+					<h2 class="mb-4">What I Do</h2>
 					<p>
-						Friendly customer service professional committed to providing high-quality service and developing customer relationships. Offering excellent interpersonal skills and knowledge of conflict resolution to lead a team of other customer service representatives.
+						I help teams build fast, maintainable web products — from polished Angular frontends to robust Node.js / NestJS APIs and the infrastructure that ships them. Below are the areas I focus on.
 					</p>
 				</div>
 			</div>
@@ -268,7 +305,7 @@
 							<i class="flaticon-analysis"></i>
 						</span>
 						<div class="desc">
-							<h3 class="mb-5">Web Design</h3>
+							<h3 class="mb-5">Frontend Engineering</h3>
 						</div>
 					</a>
 				</div>
@@ -279,7 +316,7 @@
 							<i class="flaticon-ideas"></i>
 						</span>
 						<div class="desc">
-							<h3 class="mb-5">Web Development</h3>
+							<h3 class="mb-5">Backend &amp; APIs</h3>
 						</div>
 					</a>
 				</div>
@@ -290,7 +327,7 @@
 							<i class="flaticon-flasks"></i>
 						</span>
 						<div class="desc">
-							<h3 class="mb-5">App Development</h3>
+							<h3 class="mb-5">Cloud &amp; DevOps</h3>
 						</div>
 					</a>
 				</div>
@@ -306,85 +343,110 @@
 					<h1 class="big big-2">Skills</h1>
 					<h2 class="mb-4">My Skills</h2>
 					<p>
-						I am a self learnar and Strong in design with intuitive problem-solving skills. Proficient in Angular,Node.js,MongoDB,Typescript and JAVASCRIPT. Passionate about implementing and launching new projects.
+						I specialize in the Angular and Node.js ecosystems, building enterprise-grade frontends and well-structured REST APIs. Comfortable across the stack — from TypeScript and RxJS on the client to NestJS, databases and containerized deployments.
 					</p>
 				</div>
 			</div>
-			<div class="row">
-				<div class="col-md-6 animate-box">
-					<div class="progress-wrap ftco-animate">
-						<h3>Angular</h3>
-						<div class="progress">
-							<div class="progress-bar color-1" role="progressbar" aria-valuenow="85" aria-valuemin="0"
-								aria-valuemax="100" style="width: 85%">
-								<span>85%</span>
-							</div>
+			<style>
+				.skill-card{background:#fff;border-radius:16px;padding:26px 24px;height:100%;
+					box-shadow:0 6px 22px rgba(0,0,0,.07);transition:transform .3s ease,box-shadow .3s ease;}
+				.skill-card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(245,166,35,.18);}
+				.skill-card h3{font-size:19px;font-weight:700;margin-bottom:16px;color:#2d2d2d;
+					display:flex;align-items:center;gap:10px;}
+				.skill-card h3 .dot{width:10px;height:10px;border-radius:50%;background:#F5A623;display:inline-block;}
+				.skill-pills{display:flex;flex-wrap:wrap;gap:9px;}
+				.skill-pill{display:inline-block;padding:7px 15px;border-radius:22px;font-size:13.5px;
+					color:#555;background:rgba(245,166,35,.10);border:1px solid rgba(245,166,35,.45);
+					transition:background .25s ease,color .25s ease,transform .25s ease;cursor:default;}
+				.skill-pill:hover{background:#F5A623;color:#fff;border-color:#F5A623;transform:translateY(-2px);}
+			</style>
+			<div class="row justify-content-center">
+				<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+					<div class="skill-card">
+						<h3><span class="cat-ico"><i class="fa-solid fa-laptop-code"></i></span>Frontend</h3>
+						<div class="skill-pills">
+							<span class="skill-pill">Angular 16–22</span>
+							<span class="skill-pill">TypeScript</span>
+							<span class="skill-pill">RxJS</span>
+							<span class="skill-pill">Signals</span>
+							<span class="skill-pill">HTML</span>
+							<span class="skill-pill">CSS</span>
+							<span class="skill-pill">SCSS</span>
+							<span class="skill-pill">Lit</span>
+							<span class="skill-pill">Web Components</span>
+							<span class="skill-pill">PrimeNG</span>
+							<span class="skill-pill">Angular CDK</span>
+							<span class="skill-pill">Monaco Editor</span>
+							<span class="skill-pill">Nx Monorepo</span>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-6 animate-box">
-					<div class="progress-wrap ftco-animate">
-						<h3>Node.js</h3>
-						<div class="progress">
-							<div class="progress-bar color-2" role="progressbar" aria-valuenow="90" aria-valuemin="0"
-								aria-valuemax="100" style="width: 90%">
-								<span>90%</span>
-							</div>
+				<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+					<div class="skill-card">
+						<h3><span class="cat-ico"><i class="fa-solid fa-server"></i></span>Backend</h3>
+						<div class="skill-pills">
+							<span class="skill-pill">NestJS</span>
+							<span class="skill-pill">Node.js</span>
+							<span class="skill-pill">Express</span>
+							<span class="skill-pill">REST APIs</span>
+							<span class="skill-pill">JWT</span>
+							<span class="skill-pill">OAuth / OIDC</span>
+							<span class="skill-pill">Knex</span>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-6 animate-box">
-					<div class="progress-wrap ftco-animate">
-						<h3>MongoDB</h3>
-						<div class="progress">
-							<div class="progress-bar color-3" role="progressbar" aria-valuenow="85" aria-valuemin="0"
-								aria-valuemax="100" style="width: 85%">
-								<span>85%</span>
-							</div>
+				<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+					<div class="skill-card">
+						<h3><span class="cat-ico"><i class="fa-solid fa-database"></i></span>Database</h3>
+						<div class="skill-pills">
+							<span class="skill-pill">PostgreSQL</span>
+							<span class="skill-pill">MongoDB</span>
+							<span class="skill-pill">MySQL</span>
+							<span class="skill-pill">Redis</span>
+							<span class="skill-pill">Meilisearch</span>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-6 animate-box">
-					<div class="progress-wrap ftco-animate">
-						<h3>JAVASCRIPT</h3>
-						<div class="progress">
-							<div class="progress-bar color-5" role="progressbar" aria-valuenow="95" aria-valuemin="0"
-								aria-valuemax="100" style="width: 95%">
-								<span>95%</span>
-							</div>
+				<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+					<div class="skill-card">
+						<h3><span class="cat-ico"><i class="fa-solid fa-cloud"></i></span>DevOps</h3>
+						<div class="skill-pills">
+							<span class="skill-pill">Docker</span>
+							<span class="skill-pill">Kubernetes</span>
+							<span class="skill-pill">AWS</span>
+							<span class="skill-pill">CI/CD</span>
+							<span class="skill-pill">Git</span>
+							<span class="skill-pill">RabbitMQ</span>
+							<span class="skill-pill">OpenTelemetry</span>
+							<span class="skill-pill">SigNoz</span>
+							<span class="skill-pill">Jest</span>
+							<span class="skill-pill">Webpack</span>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-6 animate-box">
-					<div class="progress-wrap ftco-animate">
-						<h3>TYPESCRIPT</h3>
-						<div class="progress">
-							<div class="progress-bar color-6" role="progressbar" aria-valuenow="85" aria-valuemin="0"
-								aria-valuemax="100" style="width: 85%">
-								<span>85%</span>
-							</div>
+				<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+					<div class="skill-card">
+						<h3><span class="cat-ico"><i class="fa-solid fa-lightbulb"></i></span>Concepts</h3>
+						<div class="skill-pills">
+							<span class="skill-pill">Data Structures</span>
+							<span class="skill-pill">Microservices</span>
+							<span class="skill-pill">System Design</span>
+							<span class="skill-pill">Multi-tenant Architecture</span>
+							<span class="skill-pill">Event-Driven Architecture</span>
+							<span class="skill-pill">BPMN / Workflow Engines</span>
+							<span class="skill-pill">JSON Schema</span>
+							<span class="skill-pill">Observability</span>
+							<span class="skill-pill">SDK Development</span>
 						</div>
 					</div>
 				</div>
-				<div class="col-md-6 animate-box">
-					<div class="progress-wrap ftco-animate">
-						<h3>CSS</h3>
-						<div class="progress">
-							<div class="progress-bar color-4" role="progressbar" aria-valuenow="90" aria-valuemin="0"
-								aria-valuemax="100" style="width: 90%">
-								<span>90%</span>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-6 animate-box">
-					<div class="progress-wrap ftco-animate">
-						<h3>HTML</h3>
-						<div class="progress">
-							<div class="progress-bar color-4" role="progressbar" aria-valuenow="90" aria-valuemin="0"
-								aria-valuemax="100" style="width: 90%">
-								<span>90%</span>
-							</div>
+				<div class="col-md-6 col-lg-4 mb-4 ftco-animate">
+					<div class="skill-card">
+						<h3><span class="cat-ico"><i class="fa-solid fa-language"></i></span>Languages</h3>
+						<div class="skill-pills">
+							<span class="skill-pill">English</span>
+							<span class="skill-pill">Malayalam</span>
+							<span class="skill-pill">Tamil</span>
 						</div>
 					</div>
 				</div>
@@ -398,6 +460,48 @@
 				<div class="col-md-12 heading-section text-center ftco-animate">
 					<h1 class="big big-2">Projects</h1>
 					<h2 class="mb-4">Projects</h2>
+				</div>
+			</div>
+
+			<div class="row mb-2">
+				<div class="col-md-12">
+					<h3 class="ftco-animate" style="color:#F5A623;font-weight:600;border-left:4px solid #F5A623;padding-left:12px;">Professional Work &mdash; Neutrinos</h3>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="ent-card">
+						<h3 class="ent-title"><span class="ent-ico">🚀</span>Alpha Platform</h3>
+						<span class="ent-sub">Low-code / No-code Platform</span>
+						<p class="ent-desc">A low-code/no-code platform built on a renderer + plugin architecture — capabilities are installed and managed like packages. Includes a drag-and-drop <strong>Workflow Studio</strong> (visual designer with a rule engine &amp; validation), multi-tenant tenancy, REST APIs and case management. Angular 17 UI (standalone components, signals, RxJS) on NestJS/Node.js, PostgreSQL/MongoDB/MySQL and Docker/Kubernetes/AWS.</p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="ent-card">
+						<h3 class="ent-title"><span class="ent-ico">📒</span>Config Ledger</h3>
+						<span class="ent-sub">Git-like Version Control · Plugin</span>
+						<p class="ent-desc">Version control for configuration — branches, commits, merge flows and history. Built with NestJS/Node.js backend APIs, durable SQL/NoSQL storage and Angular integration for promote/rollback and audit-style views.</p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="ent-card">
+						<h3 class="ent-title"><span class="ent-ico">🗂️</span>Case Management</h3>
+						<span class="ent-sub">Case Tracking · Plugin</span>
+						<p class="ent-desc">Case tracking with inbox, filtering, ownership and task assignment. Angular frontend over REST APIs; data and search backed by PostgreSQL/MongoDB, with access aligned to JWT-based auth.</p>
+					</div>
+				</div>
+				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
+					<div class="ent-card">
+						<h3 class="ent-title"><span class="ent-ico">🧩</span>Lit Component Library</h3>
+						<span class="ent-sub">Reusable Web Components</span>
+						<p class="ent-desc">A reusable library of 50+ framework-agnostic Web Components built with Lit, powering consistent UI across the Alpha Platform and its plugins. Used as the shared building blocks for the renderer and every module.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="row mb-2 mt-4">
+				<div class="col-md-12">
+					<h3 class="ftco-animate" style="color:#F5A623;font-weight:600;border-left:4px solid #F5A623;padding-left:12px;">Personal Projects</h3>
 				</div>
 			</div>
 			<div class="row">
@@ -613,8 +717,24 @@
 				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
 					<div class="block-18">
 						<div class="text">
-							<strong class="number" data-number="7">7</strong>
-							<span>Total Projects</span>
+							<strong class="number" data-number="3">3</strong>
+							<span>Years Experience</span>
+						</div>
+					</div>
+				</div>
+				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+					<div class="block-18">
+						<div class="text">
+							<strong class="number" data-number="10">10</strong>
+							<span>Projects Delivered</span>
+						</div>
+					</div>
+				</div>
+				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+					<div class="block-18">
+						<div class="text">
+							<strong class="number" data-number="50">50</strong>
+							<span>Lit Components Built</span>
 						</div>
 					</div>
 				</div>
@@ -622,23 +742,7 @@
 					<div class="block-18">
 						<div class="text">
 							<strong class="number" data-number="4">4</strong>
-							<span>Node.js Projects</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="3">3</strong>
-							<span>Angular Project</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="3">3</strong>
-							<span>Website</span>
+							<span>Enterprise Projects</span>
 						</div>
 					</div>
 				</div>
@@ -818,19 +922,87 @@
 						<a href="https://instagram.com/the_immortal_777?igshid=OGQ5ZDc2ODk2ZA==" target="_blank" class="d-flex justify-content-center align-items-center"><svg style="width: 30px; height: 30px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="instagram"><linearGradient id="a" x1="1.464" x2="14.536" y1="14.536" y2="1.464" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC107"></stop><stop offset=".507" stop-color="#F44336"></stop><stop offset=".99" stop-color="#9C27B0"></stop></linearGradient><path fill="url(#a)" d="M11 0H5a5 5 0 0 0-5 5v6a5 5 0 0 0 5 5h6a5 5 0 0 0 5-5V5a5 5 0 0 0-5-5zm3.5 11c0 1.93-1.57 3.5-3.5 3.5H5c-1.93 0-3.5-1.57-3.5-3.5V5c0-1.93 1.57-3.5 3.5-3.5h6c1.93 0 3.5 1.57 3.5 3.5v6z"></path><linearGradient id="b" x1="5.172" x2="10.828" y1="10.828" y2="5.172" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC107"></stop><stop offset=".507" stop-color="#F44336"></stop><stop offset=".99" stop-color="#9C27B0"></stop></linearGradient><path fill="url(#b)" d="M8 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm0 6.5A2.503 2.503 0 0 1 5.5 8c0-1.379 1.122-2.5 2.5-2.5s2.5 1.121 2.5 2.5c0 1.378-1.122 2.5-2.5 2.5z"></path><linearGradient id="c" x1="11.923" x2="12.677" y1="4.077" y2="3.323" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC107"></stop><stop offset=".507" stop-color="#F44336"></stop><stop offset=".99" stop-color="#9C27B0"></stop></linearGradient><circle cx="12.3" cy="3.7" r=".533" fill="url(#c)"></circle></svg></span></a>
 					</li>
 					<li class="ftco-animate">
-						<a href="https://leetcode.com/irfanali777/" target="_blank" ><svg style="width: 30px; height: 30px; margin-left: 10px !important; margin-top: 8px !important;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="leetcode"><path fill="#B3B1B0" d="M22 14.355c0-.742-.564-1.346-1.26-1.346H10.676c-.696 0-1.26.604-1.26 1.346s.563 1.346 1.26 1.346H20.74c.696.001 1.26-.603 1.26-1.346z"></path><path fill="#E7A41F" d="m3.482 18.187 4.313 4.361c.973.979 2.318 1.452 3.803 1.452 1.485 0 2.83-.512 3.805-1.494l2.588-2.637c.51-.514.492-1.365-.039-1.9-.531-.535-1.375-.553-1.884-.039l-2.676 2.607c-.462.467-1.102.662-1.809.662s-1.346-.195-1.81-.662l-4.298-4.363c-.463-.467-.696-1.15-.696-1.863 0-.713.233-1.357.696-1.824l4.285-4.38c.463-.467 1.116-.645 1.822-.645s1.346.195 1.809.662l2.676 2.606c.51.515 1.354.497 1.885-.038.531-.536.549-1.387.039-1.901l-2.588-2.636a4.994 4.994 0 0 0-2.392-1.33l-.034-.007 2.447-2.503c.512-.514.494-1.366-.037-1.901-.531-.535-1.376-.552-1.887-.038l-10.018 10.1C2.509 11.458 2 12.813 2 14.311c0 1.498.509 2.896 1.482 3.876z"></path><path fill="#070706" d="M8.115 22.814a2.109 2.109 0 0 1-.474-.361c-1.327-1.333-2.66-2.66-3.984-3.997-1.989-2.008-2.302-4.937-.786-7.32a6 6 0 0 1 .839-1.004L13.333.489c.625-.626 1.498-.652 2.079-.067.56.563.527 1.455-.078 2.066-.769.776-1.539 1.55-2.309 2.325-.041.122-.14.2-.225.287-.863.876-1.75 1.729-2.601 2.618-.111.116-.262.186-.372.305-1.423 1.423-2.863 2.83-4.266 4.272-1.135 1.167-1.097 2.938.068 4.127 1.308 1.336 2.639 2.65 3.961 3.974.067.067.136.132.204.198.468.303.474 1.25.183 1.671-.321.465-.74.75-1.333.728-.199-.006-.363-.086-.529-.179z"></path></svg></a>
+						<a href="https://leetcode.com/irfanali777/" target="_blank" ><svg style="width: 26px; height: 26px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="leetcode"><path fill="#B3B1B0" d="M22 14.355c0-.742-.564-1.346-1.26-1.346H10.676c-.696 0-1.26.604-1.26 1.346s.563 1.346 1.26 1.346H20.74c.696.001 1.26-.603 1.26-1.346z"></path><path fill="#E7A41F" d="m3.482 18.187 4.313 4.361c.973.979 2.318 1.452 3.803 1.452 1.485 0 2.83-.512 3.805-1.494l2.588-2.637c.51-.514.492-1.365-.039-1.9-.531-.535-1.375-.553-1.884-.039l-2.676 2.607c-.462.467-1.102.662-1.809.662s-1.346-.195-1.81-.662l-4.298-4.363c-.463-.467-.696-1.15-.696-1.863 0-.713.233-1.357.696-1.824l4.285-4.38c.463-.467 1.116-.645 1.822-.645s1.346.195 1.809.662l2.676 2.606c.51.515 1.354.497 1.885-.038.531-.536.549-1.387.039-1.901l-2.588-2.636a4.994 4.994 0 0 0-2.392-1.33l-.034-.007 2.447-2.503c.512-.514.494-1.366-.037-1.901-.531-.535-1.376-.552-1.887-.038l-10.018 10.1C2.509 11.458 2 12.813 2 14.311c0 1.498.509 2.896 1.482 3.876z"></path><path fill="#070706" d="M8.115 22.814a2.109 2.109 0 0 1-.474-.361c-1.327-1.333-2.66-2.66-3.984-3.997-1.989-2.008-2.302-4.937-.786-7.32a6 6 0 0 1 .839-1.004L13.333.489c.625-.626 1.498-.652 2.079-.067.56.563.527 1.455-.078 2.066-.769.776-1.539 1.55-2.309 2.325-.041.122-.14.2-.225.287-.863.876-1.75 1.729-2.601 2.618-.111.116-.262.186-.372.305-1.423 1.423-2.863 2.83-4.266 4.272-1.135 1.167-1.097 2.938.068 4.127 1.308 1.336 2.639 2.65 3.961 3.974.067.067.136.132.204.198.468.303.474 1.25.183 1.671-.321.465-.74.75-1.333.728-.199-.006-.363-.086-.529-.179z"></path></svg></a>
 					</li>
 				</ul>
 			</div>
 		</div>
 	</footer>
 
+	<!-- Resume preview modal -->
+	<div id="resume-modal" aria-hidden="true">
+		<div class="resume-backdrop"></div>
+		<div class="resume-dialog" role="dialog" aria-modal="true" aria-label="Resume preview">
+			<div class="resume-bar">
+				<span class="resume-title">📄 Irfan Ali — Resume</span>
+				<div class="resume-actions">
+					<a href="Irfan_ali.pdf" target="_blank" rel="noopener" class="resume-full">⛶ Full view</a>
+					<a href="Irfan_ali.pdf" class="resume-dl" download="Irfan_ali.pdf">⬇ Download</a>
+					<button type="button" class="resume-x" aria-label="Close">&times;</button>
+				</div>
+			</div>
+			<iframe class="resume-frame" title="Resume preview" src=""></iframe>
+		</div>
+	</div>
+	<style>
+		#resume-modal{position:fixed;inset:0;z-index:10000;display:none;}
+		#resume-modal.open{display:block;}
+		.resume-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.65);
+			-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);animation:rfade .25s ease;}
+		.resume-dialog{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+			width:min(880px,94vw);height:min(90vh,1000px);background:#fff;border-radius:14px;overflow:hidden;
+			display:flex;flex-direction:column;box-shadow:0 24px 70px rgba(0,0,0,.5);animation:rpop .3s ease;}
+		.resume-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;
+			padding:14px 18px;background:#222831;color:#fff;}
+		.resume-title{font-weight:600;font-size:15px;}
+		.resume-actions{display:flex;align-items:center;gap:12px;}
+		.resume-dl{background:#F5A623;color:#fff !important;padding:8px 16px;border-radius:24px;
+			font-size:13.5px;font-weight:600;text-decoration:none;transition:filter .2s ease,transform .2s ease;}
+		.resume-dl:hover{filter:brightness(1.07);transform:translateY(-2px);text-decoration:none;}
+		.resume-full{background:transparent;color:#fff !important;padding:8px 16px;border-radius:24px;
+			border:1px solid rgba(255,255,255,.45);font-size:13.5px;font-weight:600;text-decoration:none;
+			transition:background .2s ease,transform .2s ease;}
+		.resume-full:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;}
+		.resume-x{background:none;border:none;color:#fff;font-size:26px;line-height:1;cursor:pointer;opacity:.8;}
+		.resume-x:hover{opacity:1;}
+		.resume-frame{flex:1;width:100%;border:none;background:#525659;}
+		@keyframes rfade{from{opacity:0;}to{opacity:1;}}
+		@keyframes rpop{from{opacity:0;transform:translate(-50%,-46%) scale(.97);}to{opacity:1;transform:translate(-50%,-50%) scale(1);}}
+	</style>
+	<script>
+		(function () {
+			var modal = document.getElementById("resume-modal");
+			var frame = modal.querySelector(".resume-frame");
+			var openBtn = document.getElementById("open-resume");
+			var PDF = "Irfan_ali.pdf";
+			function open(e) {
+				if (e) e.preventDefault();
+				frame.src = PDF + "#toolbar=0&navpanes=0&scrollbar=0&view=FitH";
+				modal.classList.add("open");
+				modal.setAttribute("aria-hidden", "false");
+				document.body.style.overflow = "hidden";
+			}
+			function close() {
+				modal.classList.remove("open");
+				modal.setAttribute("aria-hidden", "true");
+				frame.src = "";
+				document.body.style.overflow = "";
+			}
+			if (openBtn) openBtn.addEventListener("click", open);
+			modal.querySelector(".resume-x").addEventListener("click", close);
+			modal.querySelector(".resume-backdrop").addEventListener("click", close);
+			document.addEventListener("keydown", function (e) {
+				if (e.key === "Escape" && modal.classList.contains("open")) close();
+			});
+		})();
+	</script>
+
 	<!-- loader div -->
 	<div id="ftco-loader" class="show fullscreen">
 		<svg class="circular" width="48px" height="48px">
 			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
 			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-				stroke="#F96D00" />
+				stroke="#F5A623" />
 		</svg>
 	</div>
 
@@ -866,6 +1038,11 @@
 	<script src="js/jquery.animateNumber.min.js"></script>
 	<script src="js/scrollax.min.js"></script>
 	<script src="js/main.js"></script>
+	<script src="js/animations.js?v=2"></script>
+	<script src="js/ux.js?v=2"></script>
+	<script src="js/cursor.js?v=2"></script>
+	<script src="js/theme.js?v=1"></script>
+	<script src="js/ai-assistant.js?v=7"></script>
 </body>
 
 </html>
